@@ -1,0 +1,3 @@
+﻿source_file,source_row,issue_code,reason,disposition,old_value,new_value
+orders.csv,2,quantity_price,Восстановлено количество по исходной строке,исправлено,0,1
+stock.csv,3,stock_link,Восстановлено имя модели по исходной строке,исправлено,Контрольная отсутствующая модель,Коврик прихожей

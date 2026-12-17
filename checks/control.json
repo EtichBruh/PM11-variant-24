@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "product": 5,
+    "size": 2,
+    "stock_item": 10,
+    "customer": 2,
+    "sales_order": 1,
+    "order_line": 1,
+    "available": 19,
+    "history": "124"
+  },
+  "actual": {
+    "product": 5,
+    "size": 2,
+    "stock_item": 10,
+    "customer": 2,
+    "sales_order": 1,
+    "order_line": 1,
+    "available": 19,
+    "history": "124"
+  },
+  "rejected_before": 2,
+  "rejected_after": 0,
+  "broken_links": 0
+}
